@@ -7,8 +7,7 @@ Status: experimental. Offline dependency resolution was simulated with a copy of
 ## Install (preview)
 
 ```sh
-wget -O /tmp/podkop-install.sh https://github.com/n7nsk/podkop-openwrt-kit/releases/download/v0.7.24-sqm-25.12.7/install.sh
-sh /tmp/podkop-install.sh
+wget -O /tmp/podkop-install.sh https://github.com/n7nsk/podkop-openwrt-kit/releases/download/v0.7.24-sqm-25.12.7/install.sh && sh /tmp/podkop-install.sh
 ```
 
 SQM is installed, not automatically enabled or configured. For the original router setup, configure Network → SQM QoS manually: interface `wan`, `cake`, `piece_of_cake.qos`, 85000 kbit/s download and upload. These rates are an example, not appropriate for every connection.
